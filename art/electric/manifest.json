@@ -1,0 +1,96 @@
+{
+ "pieces": {
+  "upperArmL": {
+   "tris": 249,
+   "joint": "shoulderL",
+   "part": "t2"
+  },
+  "upperArmR": {
+   "tris": 249,
+   "joint": "shoulderR",
+   "part": "t2"
+  },
+  "forearmL": {
+   "tris": 1088,
+   "joint": "elbowL",
+   "part": "t2"
+  },
+  "forearmR": {
+   "tris": 1088,
+   "joint": "elbowR",
+   "part": "t2"
+  },
+  "handL": {
+   "tris": 848,
+   "joint": "handL",
+   "part": "t2"
+  },
+  "handR": {
+   "tris": 848,
+   "joint": "handR",
+   "part": "t2"
+  },
+  "helm": {
+   "tris": 3350,
+   "joint": "head",
+   "part": "h2"
+  },
+  "belt": {
+   "tris": 2048,
+   "joint": "hips",
+   "part": "l2"
+  },
+  "thighL": {
+   "tris": 723,
+   "joint": "hipL",
+   "part": "l2"
+  },
+  "thighR": {
+   "tris": 723,
+   "joint": "hipR",
+   "part": "l2"
+  },
+  "shinL": {
+   "tris": 1394,
+   "joint": "kneeL",
+   "part": "l2"
+  },
+  "shinR": {
+   "tris": 1394,
+   "joint": "kneeR",
+   "part": "l2"
+  },
+  "bootL": {
+   "tris": 1041,
+   "joint": "ankleL",
+   "part": "l2"
+  },
+  "bootR": {
+   "tris": 1041,
+   "joint": "ankleR",
+   "part": "l2"
+  },
+  "chest": {
+   "tris": 4941,
+   "joint": "chest",
+   "part": "t2"
+  },
+  "pauldronL": {
+   "tris": 1300,
+   "joint": "shoulderL",
+   "part": "t2"
+  },
+  "pauldronR": {
+   "tris": 1300,
+   "joint": "shoulderR",
+   "part": "t2"
+  },
+  "hammer": {
+   "tris": 3715,
+   "joint": "handR",
+   "part": "w2"
+  }
+ },
+ "totalTris": 27340,
+ "jsonBytes": 596832
+}

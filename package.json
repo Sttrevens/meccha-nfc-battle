@@ -1,0 +1,16 @@
+{
+  "name": "meccha-nfc-battle",
+  "private": true,
+  "scripts": {
+    "build": "node tools/build.js index.html",
+    "test": "node tools/engine.test.js index.html && node ios/tools/bridge.test.cjs"
+  },
+  "devDependencies": {
+    "@fontsource/bangers": "5.3.0",
+    "@fontsource/chakra-petch": "5.3.0",
+    "@fontsource/orbitron": "5.3.0",
+    "esbuild": "0.28.2",
+    "puppeteer-core": "25.14.0",
+    "three": "0.170.0"
+  }
+}

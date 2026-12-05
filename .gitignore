@@ -1,0 +1,14 @@
+node_modules/
+.DS_Store
+__pycache__/
+*.py[cod]
+*.blend1
+/DerivedData/
+/out/
+/ios/build/
+/ios/qa/
+*.xcuserstate
+xcuserdata/
+/art/audio/reel.mp3
+/art/venom/venom.prefit.json
+/art/*/previews/

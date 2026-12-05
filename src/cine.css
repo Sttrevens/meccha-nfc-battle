@@ -1,0 +1,96 @@
+/* =====================================================================
+ * Battle cinematics: intro plates, letterbox, speed lines, Overdrive banner,
+ * halftone onomatopoeia, impact frame, DOM shake (?gl=0), demo-mode chrome.
+ * Loaded after style3d.css. The 3D camera work is in src/3d/stage.js.
+ * ===================================================================== */
+
+/* ---------- letterbox bars (toggle #s-battle.cine; HUD dimming is the HUD stylesheet's job) ---------- */
+.cine-bars{position:absolute;inset:0;z-index:25;pointer-events:none}
+.cine-bars i{position:absolute;left:0;right:0;height:0;background:#04030a;transition:height .26s cubic-bezier(.2,.8,.2,1)}
+.cine-bars i:first-child{top:0;border-bottom:2px solid rgba(25,240,255,.55)}
+.cine-bars i:last-child{bottom:0;border-top:2px solid rgba(255,43,214,.55)}
+#s-battle.cine .cine-bars i{height:10.5%}
+
+/* ---------- intro: VS name plates + ROUND slam ---------- */
+/* the root keeps the legacy .vs-splash class (page-checks counts it to prove intros never stack); neutralise its dark panel styling */
+.cine-intro.vs-splash{background:none;display:block;gap:0}
+.cine-intro.vs-splash b{font-size:inherit;letter-spacing:inherit;color:inherit;transform:none;text-shadow:none}
+.cine-intro{position:absolute;inset:0;z-index:30;pointer-events:none;overflow:hidden;animation:ciFade 1.45s linear forwards}
+.cine-intro>div{position:absolute}
+.ci-p,.ci-e{top:30%;width:27%;padding:.6rem 1.4rem .7rem;color:#06050c;border:.2rem solid var(--ink,#07060c);box-shadow:.4rem .4rem 0 rgba(7,6,12,.9);display:flex;flex-direction:column;gap:.1rem}
+.ci-p{left:2%;background:#19f0ff;clip-path:polygon(0 0,100% 0,calc(100% - 1.6rem) 100%,0 100%);transform:translateX(-130%);animation:ciInL .34s cubic-bezier(.15,1.1,.3,1) .05s forwards}
+.ci-e{right:2%;text-align:right;align-items:flex-end;background:#ff2bd6;clip-path:polygon(1.6rem 0,100% 0,100% 100%,0 100%);transform:translateX(130%);animation:ciInR .34s cubic-bezier(.15,1.1,.3,1) .05s forwards}
+.cine-intro small{font:700 1.15rem var(--mono);letter-spacing:.28em;opacity:.75}
+.cine-intro .ci-p b,.cine-intro .ci-e b{font:400 2.5rem var(--f-comic);letter-spacing:.06em;line-height:1;white-space:nowrap}
+.ci-vs{left:50%;top:26%;font:400 11rem/1 var(--f-comic);color:#fff4c4;-webkit-text-stroke:.5rem var(--ink,#07060c);paint-order:stroke fill;text-shadow:.55rem .55rem 0 var(--ink,#07060c),-.3rem 0 0 #ff2bd6,.3rem 0 0 #19f0ff;transform:translate(-50%,0) scale(4);opacity:0;animation:ciVs .42s cubic-bezier(.2,1.5,.4,1) .3s forwards}
+.ci-round{left:50%;top:67%;transform:translate(-50%,0);padding:.35rem 2.4rem;background:var(--ink,#07060c);border:.15rem solid var(--ac,#f4ff3a);color:var(--ac,#f4ff3a);font:400 2.4rem var(--f-comic);letter-spacing:.3em;white-space:nowrap;opacity:0;animation:ciRound .3s ease-out .62s forwards;text-align:center}
+.ci-round span{display:block;font:700 1.05rem var(--mono);letter-spacing:.24em;color:#fff;opacity:.8;margin-top:.1rem}
+@keyframes ciInL{to{transform:translateX(0)}}
+@keyframes ciInR{to{transform:translateX(0)}}
+@keyframes ciVs{0%{opacity:0;transform:translate(-50%,0) scale(4)}60%{opacity:1;transform:translate(-50%,0) scale(.92) rotate(-3deg)}100%{opacity:1;transform:translate(-50%,0) scale(1) rotate(-3deg)}}
+@keyframes ciRound{from{opacity:0;transform:translate(-50%,.8rem) scaleX(1.4)}to{opacity:1;transform:translate(-50%,0)}}
+@keyframes ciFade{0%,72%{opacity:1}100%{opacity:0}}
+
+/* ---------- speed lines ---------- */
+.cine-speed{position:absolute;inset:-35%;z-index:7;pointer-events:none;opacity:0;
+  background:repeating-conic-gradient(from 3deg at var(--cx,50%) var(--cy,50%),rgba(255,255,255,.95) 0 .4deg,transparent .4deg 3.4deg);
+  -webkit-mask:radial-gradient(circle at var(--cx,50%) var(--cy,50%),transparent 32%,#000 32.3%);mask:radial-gradient(circle at var(--cx,50%) var(--cy,50%),transparent 32%,#000 32.3%);
+  animation:ciSpeed .6s steps(7) forwards}
+.cine-speed.el-thermal{background-image:repeating-conic-gradient(from 3deg at var(--cx,50%) var(--cy,50%),rgba(255,190,90,.95) 0 .4deg,transparent .4deg 3.4deg)}
+.cine-speed.el-electric{background-image:repeating-conic-gradient(from 3deg at var(--cx,50%) var(--cy,50%),rgba(140,250,255,.95) 0 .4deg,transparent .4deg 3.4deg)}
+.cine-speed.el-chem{background-image:repeating-conic-gradient(from 3deg at var(--cx,50%) var(--cy,50%),rgba(150,255,150,.95) 0 .4deg,transparent .4deg 3.4deg)}
+@keyframes ciSpeed{0%{opacity:0;transform:scale(1.25) rotate(0deg)}25%{opacity:.62}70%{opacity:.5}100%{opacity:0;transform:scale(.92) rotate(3deg)}}
+
+/* ---------- Overdrive title banner ---------- */
+.cine-title{position:absolute;left:0;right:0;top:13.5%;z-index:12;pointer-events:none;display:flex;flex-direction:column;align-items:center;transform:skewY(-4deg);animation:ciTitle 1.35s cubic-bezier(.2,.9,.2,1) forwards}
+.cine-title small{align-self:flex-start;margin-left:14%;padding:.2rem 1.2rem;background:var(--ink,#07060c);color:var(--ac,#f4ff3a);font:700 1.3rem var(--mono);letter-spacing:.4em}
+.cine-title b{display:block;width:100%;padding:.3rem 0 .45rem;text-align:center;font:400 4.4rem/1 var(--f-comic);letter-spacing:.07em;color:#fff;-webkit-text-stroke:.34rem var(--ink,#07060c);paint-order:stroke fill;text-shadow:.35rem .35rem 0 var(--ink,#07060c);
+  background:radial-gradient(circle,rgba(7,6,12,.65) 0 .1rem,transparent .12rem) 0 0/.6rem .6rem,var(--oc,#ff7a1c);
+  border-top:.22rem solid var(--ink,#07060c);border-bottom:.22rem solid var(--ink,#07060c)}
+.cine-title.el-thermal{--oc:#ff6a1c}.cine-title.el-electric{--oc:#f2d400}.cine-title.el-chem{--oc:#2fe05c}
+@keyframes ciTitle{0%{opacity:0;transform:skewY(-4deg) translateX(-45%) scaleX(1.5)}14%{opacity:1;transform:skewY(-4deg) translateX(0)}78%{opacity:1;transform:skewY(-4deg) translateX(0)}100%{opacity:0;transform:skewY(-4deg) translateX(35%)}}
+
+/* ---------- halftone onomatopoeia (smaller than and offset from the damage number) ---------- */
+.onom{position:absolute;z-index:10;pointer-events:none;transform:translate(-50%,-50%) rotate(var(--rot,0deg));animation:onomIn .9s cubic-bezier(.2,1.5,.4,1) forwards}
+.onom i{position:absolute;left:50%;top:50%;width:calc(var(--sz,2rem)*4.6);height:calc(var(--sz,2rem)*3.1);transform:translate(-50%,-50%);
+  background:var(--ink,#07060c);
+  clip-path:polygon(50% 0,60% 17%,82% 5%,78% 30%,100% 36%,82% 52%,98% 74%,72% 70%,66% 96%,52% 78%,36% 100%,32% 74%,6% 80%,22% 56%,0 40%,24% 30%,18% 8%,40% 22%)}
+.onom i::after{content:"";position:absolute;inset:.3rem;clip-path:inherit;background:radial-gradient(circle,rgba(7,6,12,.85) 0 .1rem,transparent .13rem) 0 0/.55rem .55rem,var(--oc,#ff7a1c)}
+.onom b{position:relative;display:block;font:400 var(--sz,2rem)/1 var(--f-comic);letter-spacing:.05em;color:#fff;-webkit-text-stroke:.3rem var(--ink,#07060c);paint-order:stroke fill;text-shadow:.2rem .2rem 0 var(--ink,#07060c);white-space:nowrap}
+.onom.el-thermal{--oc:#ff7a1c}.onom.el-electric{--oc:#ffe21a}.onom.el-chem{--oc:#3df56a}
+.onom.el-electric b{color:#fffbd0}
+@keyframes onomIn{0%{opacity:0;transform:translate(-50%,-50%) rotate(var(--rot,0deg)) scale(.2)}22%{opacity:1;transform:translate(-50%,-50%) rotate(var(--rot,0deg)) scale(1.25)}60%{opacity:1;transform:translate(-50%,-50%) rotate(var(--rot,0deg)) scale(1)}100%{opacity:0;transform:translate(-50%,-56%) rotate(var(--rot,0deg)) scale(1.04)}}
+
+/* ---------- damage number: rendered last and on top, thick dark stroke, size set inline from the HP share ---------- */
+#fx .pop{z-index:20;-webkit-text-stroke:.38rem var(--ink,#07060c);paint-order:stroke fill;font-weight:700;letter-spacing:.01em;animation:popBig 1.05s cubic-bezier(.2,1.3,.4,1) forwards}
+#fx .pop.crit{color:#ff4a4a}
+@keyframes popBig{0%{transform:translate(-50%,0) scale(.3);opacity:0}12%{opacity:1;transform:translate(-50%,-1.2rem) scale(1.45)}28%{transform:translate(-50%,-1.8rem) scale(1)}100%{transform:translate(-50%,-6.4rem) scale(.96);opacity:0}}
+
+/* ---------- impact frame (DOM fallback; 3D does it in the post shader) + DOM shake ---------- */
+.cine-if{position:absolute;inset:0;background:#fff;mix-blend-mode:difference;z-index:40;pointer-events:none}
+#arena.dshake{animation:dshake .4s linear}
+@keyframes dshake{0%,100%{transform:translate(0,0)}12%{transform:translate(calc(var(--a,.5rem)*-1),calc(var(--a,.5rem)*.5))}27%{transform:translate(var(--a,.5rem),calc(var(--a,.5rem)*-.6))}43%{transform:translate(calc(var(--a,.5rem)*-.7),calc(var(--a,.5rem)*.3))}60%{transform:translate(calc(var(--a,.5rem)*.5),calc(var(--a,.5rem)*-.3))}80%{transform:translate(calc(var(--a,.5rem)*-.2),0)}}
+
+/* ---------- ?demo=1 showcase: no input, pressed-button cue ---------- */
+body.demo #phone *{pointer-events:none!important}
+.act.demo-press{transform:translateY(.15rem) scale(.97);box-shadow:0 0 1.6rem var(--ac,#f4ff3a),0 0 0 .2rem var(--ac,#f4ff3a) inset!important}
+
+@media (prefers-reduced-motion: reduce){
+  .cine-speed,.cine-if{display:none!important}
+  .cine-intro{animation:ciFade 1.3s linear forwards}
+  .ci-p,.ci-e{animation:none;transform:none}
+  .ci-vs{animation:none;opacity:1;transform:translate(-50%,0)}
+  .ci-round{animation:none;opacity:1}
+  .cine-title{animation:ciFade 1.2s linear forwards;transform:none}
+  #arena.dshake{animation:none}
+  .onom{animation:ciFade .9s linear forwards}
+  #fx .pop{animation:popRm 1s ease-out forwards}
+  @keyframes popRm{0%{opacity:0;transform:translate(-50%,0)}15%{opacity:1}100%{opacity:0;transform:translate(-50%,-3rem)}}
+}
+
+/* the small action banner sits just under the HUD so it never covers the cinematic framing */
+#arena .act-banner{top:7.8rem}
+
+/* softer screen flash than the base .8 so close-ups survive it */
+.flash.go{animation:camFlash .42s ease-out}
+@keyframes camFlash{0%{opacity:.5}100%{opacity:0}}

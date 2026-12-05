@@ -1,0 +1,912 @@
+{
+ "sfx": {
+  "scan_ok": [
+   {
+    "file": "scan_ok_0.mp3",
+    "seconds": 0.29,
+    "rms300_db": -21.0,
+    "peak_db": -9.7,
+    "sources": [
+     "confirmation_001"
+    ],
+    "bytes": 3702
+   },
+   {
+    "file": "scan_ok_1.mp3",
+    "seconds": 0.322,
+    "rms300_db": -21.0,
+    "peak_db": -7.0,
+    "sources": [
+     "confirmation_003"
+    ],
+    "bytes": 3963
+   }
+  ],
+  "equip": [
+   {
+    "file": "equip_0.mp3",
+    "seconds": 0.7,
+    "rms300_db": -19.0,
+    "peak_db": -10.7,
+    "sources": [
+     "switch_003",
+     "impactMetal_light_001"
+    ],
+    "bytes": 7621
+   },
+   {
+    "file": "equip_1.mp3",
+    "seconds": 0.694,
+    "rms300_db": -19.0,
+    "peak_db": -6.2,
+    "sources": [
+     "toggle_002",
+     "impactMetal_light_003"
+    ],
+    "bytes": 7621
+   },
+   {
+    "file": "equip_2.mp3",
+    "seconds": 0.809,
+    "rms300_db": -19.0,
+    "peak_db": -9.0,
+    "sources": [
+     "switch_005",
+     "impactPlate_light_002"
+    ],
+    "bytes": 8665
+   }
+  ],
+  "reveal": [
+   {
+    "file": "reveal_0.mp3",
+    "seconds": 0.876,
+    "rms300_db": -22.3,
+    "peak_db": -3.4,
+    "sources": [
+     "card-slide-3",
+     "card-place-2"
+    ],
+    "bytes": 9449
+   },
+   {
+    "file": "reveal_1.mp3",
+    "seconds": 1.303,
+    "rms300_db": -23.0,
+    "peak_db": -2.6,
+    "sources": [
+     "card-slide-5",
+     "card-place-3"
+    ],
+    "bytes": 13629
+   },
+   {
+    "file": "reveal_2.mp3",
+    "seconds": 0.859,
+    "rms300_db": -22.0,
+    "peak_db": -4.0,
+    "sources": [
+     "card-slide-1",
+     "card-place-1"
+    ],
+    "bytes": 9188
+   }
+  ],
+  "reveal_rare": [
+   {
+    "file": "reveal_rare_0.mp3",
+    "seconds": 0.75,
+    "rms300_db": -19.0,
+    "peak_db": -5.5,
+    "sources": [
+     "card-slide-3",
+     "card-place-2",
+     "Item Pickup.mp3"
+    ],
+    "bytes": 8143
+   },
+   {
+    "file": "reveal_rare_1.mp3",
+    "seconds": 0.809,
+    "rms300_db": -19.0,
+    "peak_db": -5.5,
+    "sources": [
+     "card-slide-8",
+     "card-place-1",
+     "Item Pickup.mp3"
+    ],
+    "bytes": 8665
+   }
+  ],
+  "slash": [
+   {
+    "file": "slash_0.mp3",
+    "seconds": 0.946,
+    "rms300_db": -14.0,
+    "peak_db": -4.4,
+    "sources": [
+     "sword.4.ogg",
+     "MissCellany whoosh",
+     "impactPunch_medium"
+    ],
+    "bytes": 10233
+   },
+   {
+    "file": "slash_1.mp3",
+    "seconds": 0.979,
+    "rms300_db": -14.8,
+    "peak_db": -4.8,
+    "sources": [
+     "sword.6.ogg",
+     "MissCellany whoosh",
+     "impactPunch_medium"
+    ],
+    "bytes": 10494
+   },
+   {
+    "file": "slash_2.mp3",
+    "seconds": 1.376,
+    "rms300_db": -14.0,
+    "peak_db": -4.6,
+    "sources": [
+     "sword.1.ogg",
+     "MissCellany whoosh",
+     "impactPunch_medium"
+    ],
+    "bytes": 14412
+   },
+   {
+    "file": "slash_3.mp3",
+    "seconds": 1.191,
+    "rms300_db": -14.0,
+    "peak_db": -5.2,
+    "sources": [
+     "sword.2.ogg",
+     "MissCellany whoosh",
+     "impactPunch_medium"
+    ],
+    "bytes": 12584
+   },
+   {
+    "file": "slash_4.mp3",
+    "seconds": 1.089,
+    "rms300_db": -14.0,
+    "peak_db": -3.7,
+    "sources": [
+     "sword.7.ogg",
+     "MissCellany whoosh",
+     "impactPunch_medium"
+    ],
+    "bytes": 11539
+   },
+   {
+    "file": "slash_5.mp3",
+    "seconds": 0.73,
+    "rms300_db": -14.0,
+    "peak_db": -2.9,
+    "sources": [
+     "sword.3.ogg",
+     "MissCellany whoosh",
+     "impactPunch_medium"
+    ],
+    "bytes": 7882
+   }
+  ],
+  "slash_big": [
+   {
+    "file": "slash_big_0.mp3",
+    "seconds": 1.738,
+    "rms300_db": -12.8,
+    "peak_db": -4.4,
+    "sources": [
+     "sword.9.ogg",
+     "bang_09",
+     "impactMetal_heavy"
+    ],
+    "bytes": 18070
+   },
+   {
+    "file": "slash_big_1.mp3",
+    "seconds": 1.839,
+    "rms300_db": -12.9,
+    "peak_db": -4.2,
+    "sources": [
+     "sword.10.ogg",
+     "bang_09",
+     "impactMetal_heavy"
+    ],
+    "bytes": 19114
+   },
+   {
+    "file": "slash_big_2.mp3",
+    "seconds": 1.707,
+    "rms300_db": -13.0,
+    "peak_db": -4.1,
+    "sources": [
+     "sword.8.ogg",
+     "bang_09",
+     "impactMetal_heavy"
+    ],
+    "bytes": 17808
+   }
+  ],
+  "shot_thermal": [
+   {
+    "file": "shot_thermal_0.mp3",
+    "seconds": 1.952,
+    "rms300_db": -15.0,
+    "peak_db": -4.1,
+    "sources": [
+     "cannon_01",
+     "Laser accent",
+     "bang"
+    ],
+    "bytes": 20159
+   },
+   {
+    "file": "shot_thermal_1.mp3",
+    "seconds": 2.142,
+    "rms300_db": -15.0,
+    "peak_db": -4.4,
+    "sources": [
+     "cannon_02",
+     "Laser accent",
+     "bang"
+    ],
+    "bytes": 21988
+   },
+   {
+    "file": "shot_thermal_2.mp3",
+    "seconds": 1.952,
+    "rms300_db": -15.0,
+    "peak_db": -3.5,
+    "sources": [
+     "cannon_04",
+     "Laser accent",
+     "bang"
+    ],
+    "bytes": 20159
+   }
+  ],
+  "shot_electric": [
+   {
+    "file": "shot_electric_0.mp3",
+    "seconds": 1.271,
+    "rms300_db": -15.0,
+    "peak_db": -3.5,
+    "sources": [
+     "JoelAudio zap",
+     "Laser_01"
+    ],
+    "bytes": 13367
+   },
+   {
+    "file": "shot_electric_1.mp3",
+    "seconds": 1.53,
+    "rms300_db": -15.0,
+    "peak_db": -5.8,
+    "sources": [
+     "JoelAudio zap",
+     "Laser_03"
+    ],
+    "bytes": 15980
+   },
+   {
+    "file": "shot_electric_2.mp3",
+    "seconds": 1.53,
+    "rms300_db": -15.0,
+    "peak_db": -5.8,
+    "sources": [
+     "JoelAudio zap",
+     "Laser_08"
+    ],
+    "bytes": 15980
+   }
+  ],
+  "shot_chem": [
+   {
+    "file": "shot_chem_0.mp3",
+    "seconds": 1.647,
+    "rms300_db": -15.0,
+    "peak_db": -4.5,
+    "sources": [
+     "202094_3756348-hq.mp3",
+     "Laser accent",
+     "bang"
+    ],
+    "bytes": 17286
+   },
+   {
+    "file": "shot_chem_1.mp3",
+    "seconds": 1.161,
+    "rms300_db": -15.0,
+    "peak_db": -5.5,
+    "sources": [
+     "758633_2522180-hq.mp3",
+     "Laser accent",
+     "bang"
+    ],
+    "bytes": 12323
+   },
+   {
+    "file": "shot_chem_2.mp3",
+    "seconds": 1.647,
+    "rms300_db": -15.0,
+    "peak_db": -3.7,
+    "sources": [
+     "202094_3756348-hq.mp3",
+     "Laser accent",
+     "bang"
+    ],
+    "bytes": 17286
+   }
+  ],
+  "shot_big": [
+   {
+    "file": "shot_big_0.mp3",
+    "seconds": 2.757,
+    "rms300_db": -12.0,
+    "peak_db": -3.6,
+    "sources": [
+     "cannon_02.ogg",
+     "Laser_02",
+     "bang_03"
+    ],
+    "bytes": 28257
+   },
+   {
+    "file": "shot_big_1.mp3",
+    "seconds": 2.757,
+    "rms300_db": -12.0,
+    "peak_db": -3.2,
+    "sources": [
+     "cannon_01.ogg",
+     "Laser_02",
+     "bang_03"
+    ],
+    "bytes": 28257
+   },
+   {
+    "file": "shot_big_2.mp3",
+    "seconds": 2.757,
+    "rms300_db": -12.0,
+    "peak_db": -2.9,
+    "sources": [
+     "cannon_05.ogg",
+     "Laser_02",
+     "bang_03"
+    ],
+    "bytes": 28257
+   }
+  ],
+  "bolt": [
+   {
+    "file": "bolt_0.mp3",
+    "seconds": 0.716,
+    "rms300_db": -15.1,
+    "peak_db": -2.9,
+    "sources": [
+     "JoelAudio zap"
+    ],
+    "bytes": 7882
+   },
+   {
+    "file": "bolt_1.mp3",
+    "seconds": 0.651,
+    "rms300_db": -15.1,
+    "peak_db": -2.8,
+    "sources": [
+     "JoelAudio zap"
+    ],
+    "bytes": 7098
+   },
+   {
+    "file": "bolt_2.mp3",
+    "seconds": 0.774,
+    "rms300_db": -15.1,
+    "peak_db": -2.8,
+    "sources": [
+     "JoelAudio zap"
+    ],
+    "bytes": 8404
+   }
+  ],
+  "bolt_big": [
+   {
+    "file": "bolt_big_0.mp3",
+    "seconds": 1.036,
+    "rms300_db": -12.8,
+    "peak_db": -3.7,
+    "sources": [
+     "JoelAudio zap",
+     "BigKahuna360 shock"
+    ],
+    "bytes": 11016
+   }
+  ],
+  "stun": [
+   {
+    "file": "stun_0.mp3",
+    "seconds": 1.036,
+    "rms300_db": -17.0,
+    "peak_db": -7.5,
+    "sources": [
+     "BigKahuna360 shock",
+     "JoelAudio zap"
+    ],
+    "bytes": 11016
+   }
+  ],
+  "hit": [
+   {
+    "file": "hit_0.mp3",
+    "seconds": 0.721,
+    "rms300_db": -14.2,
+    "peak_db": -4.6,
+    "sources": [
+     "impactMetal_light",
+     "impactPunch_medium",
+     "impactPunch_heavy",
+     "impactPlate_medium"
+    ],
+    "bytes": 7882
+   },
+   {
+    "file": "hit_1.mp3",
+    "seconds": 0.728,
+    "rms300_db": -14.2,
+    "peak_db": -4.3,
+    "sources": [
+     "impactMetal_light",
+     "impactPunch_medium",
+     "impactPunch_heavy",
+     "impactPlate_medium"
+    ],
+    "bytes": 7882
+   },
+   {
+    "file": "hit_2.mp3",
+    "seconds": 0.638,
+    "rms300_db": -14.2,
+    "peak_db": -4.4,
+    "sources": [
+     "impactMetal_light",
+     "impactPunch_medium",
+     "impactPunch_heavy",
+     "impactPlate_medium"
+    ],
+    "bytes": 7098
+   },
+   {
+    "file": "hit_3.mp3",
+    "seconds": 0.766,
+    "rms300_db": -14.0,
+    "peak_db": -4.4,
+    "sources": [
+     "impactMetal_light",
+     "impactPunch_medium",
+     "impactPunch_heavy",
+     "impactPlate_medium"
+    ],
+    "bytes": 8404
+   },
+   {
+    "file": "hit_4.mp3",
+    "seconds": 0.646,
+    "rms300_db": -14.2,
+    "peak_db": -4.3,
+    "sources": [
+     "impactMetal_light",
+     "impactPunch_medium",
+     "impactPunch_heavy",
+     "impactPlate_medium"
+    ],
+    "bytes": 7098
+   },
+   {
+    "file": "hit_5.mp3",
+    "seconds": 0.721,
+    "rms300_db": -14.2,
+    "peak_db": -4.6,
+    "sources": [
+     "impactMetal_light",
+     "impactPunch_medium",
+     "impactPunch_heavy",
+     "impactPlate_medium"
+    ],
+    "bytes": 7882
+   },
+   {
+    "file": "hit_6.mp3",
+    "seconds": 0.728,
+    "rms300_db": -14.2,
+    "peak_db": -4.3,
+    "sources": [
+     "impactMetal_light",
+     "impactPunch_medium",
+     "impactPunch_heavy",
+     "impactPlate_medium"
+    ],
+    "bytes": 7882
+   }
+  ],
+  "counter": [
+   {
+    "file": "counter_0.mp3",
+    "seconds": 1.407,
+    "rms300_db": -11.0,
+    "peak_db": -2.5,
+    "sources": [
+     "impactPunch_heavy",
+     "impactMetal_heavy",
+     "sword_clash",
+     "bang_09",
+     "impactPlate_heavy"
+    ],
+    "bytes": 14674
+   },
+   {
+    "file": "counter_1.mp3",
+    "seconds": 1.407,
+    "rms300_db": -11.9,
+    "peak_db": -4.6,
+    "sources": [
+     "impactPunch_heavy",
+     "impactMetal_heavy",
+     "sword_clash",
+     "bang_09",
+     "impactPlate_heavy"
+    ],
+    "bytes": 14674
+   },
+   {
+    "file": "counter_2.mp3",
+    "seconds": 1.407,
+    "rms300_db": -11.9,
+    "peak_db": -4.5,
+    "sources": [
+     "impactPunch_heavy",
+     "impactMetal_heavy",
+     "sword_clash",
+     "bang_09",
+     "impactPlate_heavy"
+    ],
+    "bytes": 14674
+   },
+   {
+    "file": "counter_3.mp3",
+    "seconds": 1.407,
+    "rms300_db": -11.8,
+    "peak_db": -4.7,
+    "sources": [
+     "impactPunch_heavy",
+     "impactMetal_heavy",
+     "sword_clash",
+     "bang_09",
+     "impactPlate_heavy"
+    ],
+    "bytes": 14674
+   }
+  ],
+  "resist": [
+   {
+    "file": "resist_0.mp3",
+    "seconds": 1.214,
+    "rms300_db": -16.0,
+    "peak_db": -6.9,
+    "sources": [
+     "sword_clash",
+     "impactPlate_heavy"
+    ],
+    "bytes": 12845
+   },
+   {
+    "file": "resist_1.mp3",
+    "seconds": 0.912,
+    "rms300_db": -16.0,
+    "peak_db": -3.1,
+    "sources": [
+     "sword_clash",
+     "impactPlate_heavy"
+    ],
+    "bytes": 9710
+   },
+   {
+    "file": "resist_2.mp3",
+    "seconds": 0.98,
+    "rms300_db": -16.0,
+    "peak_db": -5.9,
+    "sources": [
+     "sword_clash",
+     "impactPlate_heavy"
+    ],
+    "bytes": 10494
+   },
+   {
+    "file": "resist_3.mp3",
+    "seconds": 1.104,
+    "rms300_db": -16.0,
+    "peak_db": -4.8,
+    "sources": [
+     "sword_clash",
+     "impactPlate_heavy"
+    ],
+    "bytes": 11800
+   }
+  ],
+  "guard": [
+   {
+    "file": "guard_0.mp3",
+    "seconds": 0.979,
+    "rms300_db": -15.5,
+    "peak_db": -3.9,
+    "sources": [
+     "Eevan shield",
+     "sword_clash"
+    ],
+    "bytes": 10494
+   },
+   {
+    "file": "guard_1.mp3",
+    "seconds": 0.977,
+    "rms300_db": -15.5,
+    "peak_db": -4.4,
+    "sources": [
+     "Eevan shield",
+     "sword_clash"
+    ],
+    "bytes": 10494
+   },
+   {
+    "file": "guard_2.mp3",
+    "seconds": 0.967,
+    "rms300_db": -15.5,
+    "peak_db": -3.5,
+    "sources": [
+     "Eevan shield",
+     "sword_clash"
+    ],
+    "bytes": 10494
+   }
+  ],
+  "poison": [
+   {
+    "file": "poison_0.mp3",
+    "seconds": 0.687,
+    "rms300_db": -19.0,
+    "peak_db": -3.5,
+    "sources": [
+     "202094_3756348-hq.mp3"
+    ],
+    "bytes": 7621
+   },
+   {
+    "file": "poison_1.mp3",
+    "seconds": 0.7,
+    "rms300_db": -19.6,
+    "peak_db": -4.5,
+    "sources": [
+     "202094_3756348-hq.mp3"
+    ],
+    "bytes": 7621
+   },
+   {
+    "file": "poison_2.mp3",
+    "seconds": 0.888,
+    "rms300_db": -19.0,
+    "peak_db": -5.0,
+    "sources": [
+     "758633_2522180-hq.mp3"
+    ],
+    "bytes": 9449
+   },
+   {
+    "file": "poison_3.mp3",
+    "seconds": 0.727,
+    "rms300_db": -23.3,
+    "peak_db": -2.6,
+    "sources": [
+     "705073_7943867-hq.mp3"
+    ],
+    "bytes": 7882
+   },
+   {
+    "file": "poison_4.mp3",
+    "seconds": 0.763,
+    "rms300_db": -22.6,
+    "peak_db": -2.7,
+    "sources": [
+     "705073_7943867-hq.mp3"
+    ],
+    "bytes": 8404
+   }
+  ],
+  "heal": [
+   {
+    "file": "heal_0.mp3",
+    "seconds": 1.555,
+    "rms300_db": -17.0,
+    "peak_db": -6.4,
+    "sources": [
+     "Ability Learn.mp3"
+    ],
+    "bytes": 16241
+   },
+   {
+    "file": "heal_1.mp3",
+    "seconds": 1.385,
+    "rms300_db": -17.0,
+    "peak_db": -6.4,
+    "sources": [
+     "Ability Learn.mp3 +2"
+    ],
+    "bytes": 14674
+   }
+  ],
+  "ko": [
+   {
+    "file": "ko_0.mp3",
+    "seconds": 2.9,
+    "rms300_db": -11.4,
+    "peak_db": -3.9,
+    "sources": [
+     "bang_03.ogg",
+     "cannon_02.ogg",
+     "bang_07",
+     "Power Down"
+    ],
+    "bytes": 29825
+   },
+   {
+    "file": "ko_1.mp3",
+    "seconds": 2.9,
+    "rms300_db": -11.3,
+    "peak_db": -3.6,
+    "sources": [
+     "bang_06.ogg",
+     "cannon_01.ogg",
+     "bang_07",
+     "Power Down"
+    ],
+    "bytes": 29825
+   }
+  ],
+  "ko_pop": [
+   {
+    "file": "ko_pop_0.mp3",
+    "seconds": 1.061,
+    "rms300_db": -14.0,
+    "peak_db": -4.1,
+    "sources": [
+     "bang_01.ogg",
+     "cannon_03.ogg"
+    ],
+    "bytes": 11278
+   },
+   {
+    "file": "ko_pop_1.mp3",
+    "seconds": 0.764,
+    "rms300_db": -14.4,
+    "peak_db": -2.6,
+    "sources": [
+     "bang_02.ogg",
+     "shot_02.ogg"
+    ],
+    "bytes": 8404
+   },
+   {
+    "file": "ko_pop_2.mp3",
+    "seconds": 1.189,
+    "rms300_db": -14.0,
+    "peak_db": -3.2,
+    "sources": [
+     "bang_04.ogg",
+     "cannon_04.ogg"
+    ],
+    "bytes": 12584
+   },
+   {
+    "file": "ko_pop_3.mp3",
+    "seconds": 1.203,
+    "rms300_db": -15.1,
+    "peak_db": -2.6,
+    "sources": [
+     "bang_05.ogg",
+     "shot_01.ogg"
+    ],
+    "bytes": 12845
+   }
+  ],
+  "overdrive_charge": [
+   {
+    "file": "overdrive_charge_0.mp3",
+    "seconds": 1.6,
+    "rms300_db": -14.0,
+    "peak_db": -7.2,
+    "sources": [
+     "WarpDrive_00 reversed"
+    ],
+    "bytes": 16763
+   }
+  ],
+  "overdrive_hit": [
+   {
+    "file": "overdrive_hit_0.mp3",
+    "seconds": 3.221,
+    "rms300_db": -9.0,
+    "peak_db": -5.1,
+    "sources": [
+     "deep_ slam/boom",
+     "bang_03",
+     "cannon_02",
+     "bang_07"
+    ],
+    "bytes": 32959
+   }
+  ],
+  "levelup": [
+   {
+    "file": "levelup_0.mp3",
+    "seconds": 2.597,
+    "rms300_db": -15.0,
+    "peak_db": -4.2,
+    "sources": [
+     "Level Up.mp3"
+    ],
+    "bytes": 26690
+   }
+  ],
+  "victory": [
+   {
+    "file": "victory_0.mp3",
+    "seconds": 3.072,
+    "rms300_db": -13.7,
+    "peak_db": -3.7,
+    "sources": [
+     "Jingle_Win_00.mp3"
+    ],
+    "bytes": 31392
+   }
+  ],
+  "defeat": [
+   {
+    "file": "defeat_0.mp3",
+    "seconds": 3.545,
+    "rms300_db": -17.0,
+    "peak_db": -10.2,
+    "sources": [
+     "Jingle_Lose_00.mp3"
+    ],
+    "bytes": 36094
+   }
+  ]
+ },
+ "music": {
+  "menu": {
+   "file": "music_menu.mp3",
+   "src": "night_club_chill_100bpm.ogg",
+   "bpm": 100,
+   "bars": 24,
+   "seam": 0.9819,
+   "body": 1.068,
+   "start_s": 96.0,
+   "loopStart": 1.0,
+   "loopEnd": 58.6,
+   "seconds": 59.6,
+   "bytes": 835335
+  },
+  "battle": {
+   "file": "music_battle.mp3",
+   "src": "ai_fight_120bpm.ogg",
+   "bpm": 120,
+   "bars": 32,
+   "seam": 0.9795,
+   "body": 1.112,
+   "start_s": 112.0,
+   "loopStart": 1.0,
+   "loopEnd": 65.0,
+   "seconds": 66.0,
+   "bytes": 924935
+  }
+ }
+}

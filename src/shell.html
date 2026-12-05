@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--
+  MECHA NFC BATTLE · single-file build · ALPHA 0.4 (landscape)
+  Layout: stylesheet, then screen skeletons, then script blocks:
+    1. Data + rules engine (pure logic, no DOM): TUNE / ELEMENTS / PARTS / SETS / MAPS / OPPONENTS.
+    2. Art: procedural SVG (layered parts: head, torso with arms, legs, weapon).
+    3. GL: bundled WebGL renderer (window.MECHA3D).
+    4. Audio: WebAudio synth SFX + music (window.SFX).
+    5. Cine: battle cinematic DOM layer (src/cine.js) + the ?demo=1 showcase.
+    6. UI: navigation, save (localStorage), scan + reveal, hangar, sortie, battle playback, rulebook, lobby, Web NFC.
+  Screen: landscape 78x36 rem; root font-size = window height / 36; portrait phones get a rotate prompt, desktop windows get a phone frame.
+  URL params: ?card=w3,h2 scan cards | ?all=1 unlock all | ?reset=1 wipe | ?fast=1 fast animations | ?screen=hangar deep link | ?gl=0 force 2D | ?demo=1 looping cinematic showcase (add &arena=acid|storm|lava to pin one; nothing is saved).
+  Battles are settled by playRound() as an event stream; the UI only plays it back; both sides share one settlement path.
+-->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0a0a12">
+<title>MECHA NFC BATTLE</title>
+<style><!--@css--></style>
+</head>
+<body><!--@body--><script><!--@core--></script>
+<script><!--@art--></script>
+<script><!--@gl--></script>
+<script><!--@audiodata--></script>
+<script><!--@audio--></script>
+<script><!--@cine--></script>
+<script><!--@ui--></script>
+</body>
+</html>

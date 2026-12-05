@@ -1,0 +1,251 @@
+
+<div id="phone">
+
+  <!-- title -->
+  <section class="screen active" id="s-title">
+    <div class="gl-bg" id="gl-title-bg"><i class="b2-title-scrim"></i></div>
+    <div class="tl-stage"><i class="tl-ring"></i><div class="tmech mecha" id="title-mecha"></div></div>
+    <div class="tl-main">
+      <div class="logo"><span>MECHA NFC</span><b>BATTLE</b></div>
+      <div class="tag-line"><span>TAP</span> / <span>BUILD</span> / <span>BATTLE</span></div>
+      <button class="btn pri big" id="btn-start">START</button>
+    </div>
+  </section>
+
+  <!-- hub -->
+  <section class="screen" id="s-hub">
+    <header class="tb">
+      <h1>MECHA NFC</h1><div class="grow"></div>
+      <span class="chip" id="hub-count"></span>
+      <button class="ibtn" id="btn-mute" aria-label="MUTE"></button>
+      <button class="ibtn" id="btn-settings" aria-label="SETTINGS"></button>
+    </header>
+    <div class="hub-body">
+      <div class="hub-stage pn">
+        <div id="hub-badges"></div>
+        <div id="hub-power"><b>0</b><span>POWER</span></div>
+        <div class="mecha" id="hub-mecha"></div>
+        <div id="hub-lv"></div>
+      </div>
+      <div class="hub-side">
+        <div id="hub-brief" class="pn"></div>
+        <div class="statrow" id="hub-stats"></div>
+        <button class="btn pri big" id="hub-sortie"></button>
+        <div class="tiles">
+          <button class="tile" data-go="scan" id="tile-scan"></button>
+          <button class="tile" data-go="hangar"></button>
+          <button class="tile" data-go="rules"></button>
+          <button class="tile" data-go="lobby"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- scan cards -->
+  <section class="screen" id="s-scan">
+    <header class="tb"><button class="ibtn" data-back aria-label="BACK"></button><h1>SCAN</h1><div class="grow"></div><span class="chip" id="scan-count"></span></header>
+    <div class="scan-body">
+      <div class="scan-left">
+        <div class="scan-stage"><i class="nfc-ring"></i><i class="nfc-ring"></i><i class="nfc-ring"></i><div class="nfc-core" id="nfc-core"></div></div>
+        <div class="hint">Hold an <b>NFC card</b> near your phone.<br>Collect the part.</div>
+        <div class="scan-actions"><button class="btn pri" id="btn-nfc"></button><button class="btn" id="btn-scan-random"></button></div>
+        <div class="nfc-state" id="nfc-state"></div>
+      </div>
+      <div class="scan-right">
+        <div class="desk-title" id="desk-title"></div>
+        <div class="desk scroll" id="desk"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- hangar -->
+  <section class="screen" id="s-hangar">
+    <header class="tb"><button class="ibtn" data-back aria-label="BACK"></button><h1>HANGAR</h1><div class="grow"></div><button class="btn small" id="hg-scan"></button><button class="btn pri small" id="hg-go"></button><span class="chip" id="hg-count"></span></header>
+    <div class="hg-body">
+      <div class="hg-left pn b2-hg">
+        <div class="hg-mech mecha b2-hgstage" id="hg-mecha"></div>
+        <div id="hg-stats"></div>
+        <div id="hg-set"></div>
+      </div>
+      <div class="hg-mid">
+        <div class="slot-tabs" id="slot-tabs"></div>
+        <div id="hg-grid" class="scroll"></div>
+      </div>
+      <div class="hg-right pn">
+        <div id="hg-info" class="scroll"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- sortie prep -->
+  <section class="screen" id="s-sortie">
+    <header class="tb"><button class="ibtn" data-back aria-label="BACK"></button><h1>SORTIE</h1><div class="grow"></div></header>
+    <div class="so-body">
+      <div class="so-left pn">
+        <div class="mecha" id="so-mecha"></div>
+        <div class="info" id="so-info"></div>
+        <button class="btn small" id="so-edit"></button>
+      </div>
+      <div class="so-mid">
+        <div class="sec">MAP<small id="so-map-hint"></small></div>
+        <div class="maps" id="so-maps"></div>
+        <div id="map-desc" class="pn"><div id="map-text" class="scroll"></div></div>
+      </div>
+      <div class="so-right">
+        <div class="sec">OPPONENT<small>ELEMENT MATCHUP</small></div>
+        <div class="opps" id="so-opps"></div>
+        <div id="opp-desc" class="pn"></div>
+        <button class="btn pri big" id="so-go"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- battle -->
+  <section class="screen" id="s-battle">
+    <div id="arena">
+      <div class="bg" id="arena-bg"></div>
+      <div class="weather"></div>
+      <div class="floor"></div>
+      <div class="fighters">
+        <div class="fighter p2" id="f-p2"><div class="mw" id="mw-p2"></div><div class="gnd"></div></div>
+        <div class="fighter p" id="f-p"><div class="mw" id="mw-p"></div><div class="gnd"></div><div class="nameplate">PLAYER</div></div>
+        <div class="fighter e" id="f-e"><div class="mw" id="mw-e"></div><div class="gnd"></div><div class="nameplate" id="np-e">ENEMY</div></div>
+        <div class="fighter e2" id="f-e2"><div class="mw" id="mw-e2"></div><div class="gnd"></div></div>
+      </div>
+      <div class="mu-pair"><div class="mu-row" id="mu-e"></div><div class="mu-row" id="mu-p"></div></div>
+      <div id="fx"></div>
+      <div class="flash" id="flash"></div>
+    </div>
+    <div class="hpbox" id="hud-p"></div>
+    <div class="hpbox r" id="hud-e"></div>
+    <div id="hud-duo"></div>
+    <div class="bt-top"><div id="round-banner"></div><div class="map-chip" id="map-chip"></div><div id="bt-alerts"></div><div class="bt-btns"><button class="hchip" id="btn-fast" title="FAST BATTLE" aria-label="FAST BATTLE">1×</button><button class="hchip" id="btn-flee" title="RETREAT" aria-label="RETREAT"></button></div><div id="coach"></div></div>
+    <div id="battle-skill"></div>
+    <div id="battle-log"></div>
+    <div id="action-bar"></div>
+    <div class="cine-bars"><i></i><i></i></div>
+  </section>
+
+  <!-- rulebook -->
+  <section class="screen" id="s-rules">
+    <header class="tb"><button class="ibtn" data-back aria-label="BACK"></button><h1>HOW TO PLAY</h1><div class="grow"></div></header>
+    <div class="rules-wrap">
+      <div id="rules-left"></div>
+      <div id="rules-body" class="scroll rb"></div>
+    </div>
+  </section>
+
+  <!-- lobby -->
+  <section class="screen" id="s-lobby">
+    <header class="tb"><button class="ibtn" data-back aria-label="BACK"></button><h1>VERSUS</h1><div class="grow"></div></header>
+    <div id="lobby-body" class="scroll"></div>
+  </section>
+
+  <!-- friend duel -->
+  <section class="screen" id="s-friend">
+    <header class="tb"><button class="ibtn" data-back aria-label="BACK"></button><h1>FRIENDS</h1><div class="grow"></div><button class="btn small" id="fr-add"></button><span class="chip" id="fr-count"></span></header>
+    <div class="fr-body">
+      <div class="fr-list" id="fr-list"></div>
+      <div class="fr-hint">ADD FRIEND · hold two phones back to back · CHALLENGE sends a duel invite</div>
+    </div>
+  </section>
+
+  <!-- 2v2 team room -->
+  <section class="screen" id="s-duo">
+    <header class="tb"><button class="ibtn" data-back aria-label="BACK"></button><h1>2V2 TEAM</h1><div class="grow"></div><span class="chip" id="duo-chip"></span></header>
+    <div class="duo-body">
+      <div class="duo-slots" id="duo-slots"></div>
+      <div class="duo-foot"><span class="duo-hint" id="duo-hint"></span><button class="btn pri big" id="duo-find"></button></div>
+    </div>
+  </section>
+
+  <!-- ranked -->
+  <section class="screen" id="s-rank">
+    <header class="tb"><button class="ibtn" data-back aria-label="BACK"></button><h1>RANKED</h1><div class="grow"></div><span class="chip">SEASON 1</span></header>
+    <div class="rank-body">
+      <div class="rank-left pn"><div id="rank-badge"></div><div class="rank-sub" id="rank-sub"></div></div>
+      <div class="rank-right">
+        <div class="sec">RANK POINTS<small id="rank-season">SEASON 1</small></div>
+        <div class="rank-points"><b id="rank-points">0</b><span>/ 100</span></div>
+        <div class="rank-bar"><i id="rank-fill"></i></div>
+        <div id="rank-note" class="pn"></div>
+        <button class="btn pri big" id="rank-play"></button>
+        <div class="rank-foot" id="rank-foot"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- leaderboard -->
+  <section class="screen" id="s-board">
+    <header class="tb"><button class="ibtn" data-back aria-label="BACK"></button><h1>LEADERBOARD</h1><div class="grow"></div><span class="chip">SEASON 1</span></header>
+    <div class="board-body">
+      <div class="board-top"><span>TOP 20 · SEASON 1</span><span id="board-me"></span></div>
+      <div class="board-list" id="board-list"></div>
+    </div>
+  </section>
+
+  <!-- overlays -->
+  <div id="ov-reveal">
+    <div class="rv-card"><div class="flip" id="rv-flip"><div class="flip-in"><div class="flip-back flip-face" id="rv-back"></div><div class="flip-front flip-face" id="rv-front"></div></div></div></div>
+    <div class="rv-side">
+      <div class="rv-title" id="rv-title">NEW CARD</div>
+      <div class="rv-note" id="rv-note"></div>
+      <div class="rv-actions"><button class="btn ghost" id="rv-keep">KEEP</button><button class="btn pri" id="rv-equip">EQUIP</button></div>
+    </div>
+  </div>
+  <div id="ov-result">
+    <div class="res-box pn">
+      <div class="res-left"><div id="res-title"></div><div id="res-sum"></div><div id="res-note"></div></div>
+      <div class="res-right"><div class="res-h" id="res-h">PART XP</div><div id="res-xp"></div><div id="res-actions"></div></div>
+    </div>
+  </div>
+  <!-- friend challenge -->
+  <div id="ov-friend" class="net-ov" aria-live="polite">
+    <div class="net-box pn">
+      <div class="net-kicker" id="fr-kicker">CHALLENGE SENT</div>
+      <div class="net-mech" id="fr-mech"></div>
+      <div class="net-title" id="fr-title">WAITING FOR ALEX</div>
+      <div class="net-dots" id="fr-dots"><i></i><i></i><i></i></div>
+      <div class="net-sub" id="fr-sub">FRIEND DUEL · ONLINE</div>
+    </div>
+  </div>
+
+  <!-- matchmaking / 2v2 vs splash -->
+  <div id="ov-duo" class="net-ov" aria-live="polite">
+    <div class="net-box pn duo-box">
+      <div class="net-kicker" id="duo-kicker">SEARCHING FOR OPPONENTS</div>
+      <div class="duo-search" id="duo-search">
+        <div class="net-radar"><i></i><b id="duo-timer">0:00</b></div>
+        <div class="net-sub" id="duo-sub">2V2 · SEASON 1</div>
+      </div>
+      <div class="duo-vs" id="duo-vs"></div>
+    </div>
+  </div>
+
+  <!-- rank up -->
+  <div id="ov-rank" aria-live="polite">
+    <div class="rk-box pn" id="rk-box">
+      <div class="rk-kicker">SEASON 1 · RANK UP</div>
+      <div class="rk-burst" aria-hidden="true"></div>
+      <div class="rk-stage">
+        <div class="rk-badge-wrap from" id="rk-from"></div>
+        <div class="rk-arrow">&rarr;</div>
+        <div class="rk-badge-wrap to" id="rk-to"></div>
+      </div>
+      <div class="rk-title" id="rk-title">PROMOTED</div>
+      <div class="rk-prog"><div class="rk-bar"><i id="rk-fill"></i></div><span id="rk-pts"></span></div>
+      <div class="rk-actions" id="rk-actions"><button class="btn pri" id="rk-board">LEADERBOARD</button></div>
+    </div>
+  </div>
+
+  <!-- incoming duel invite (shoot mode trigger on hub / lobby) -->
+  <div id="invite" role="status">
+    <div class="inv-in"><span class="inv-k">DUEL INVITE</span><b id="inv-name">JAY CHALLENGES YOU</b></div>
+    <div class="inv-acts"><button class="btn small pri" id="inv-accept">ACCEPT</button><button class="btn small ghost" id="inv-decline">DECLINE</button></div>
+  </div>
+
+  <div id="modal"><div class="sheet pn" id="sheet"></div></div>
+  <div id="toast"></div>
+</div>
+<button id="shoot-tap" aria-hidden="true" tabindex="-1"></button>
+<div id="rotate"><div class="rot-icon"></div><b id="rot-t">ROTATE PHONE</b><span>LANDSCAPE BATTLE</span></div>

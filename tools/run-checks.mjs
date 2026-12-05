@@ -1,0 +1,7 @@
+import fs from 'node:fs';
+import {fileURLToPath} from 'node:url';
+import {launch,address,parseArgs,consoleChecks} from './shot.mjs';
+const args=parseArgs(process.argv.slice(2)),target=args._[0];if(!target)throw Error('usage: node tools/run-checks.mjs <file> [--size 844x390] [--rounds 40] [--url-suffix "?gl=0"]');
+const sizes=args.size?String(args.size).split(','):['844x390','667x375'];const checks=fs.readFileSync(fileURLToPath(new URL('./page-checks.js',import.meta.url)),'utf8');
+for(const size of sizes){const {browser,page,angle}=await launch(size),messages=consoleChecks(page);try{await page.goto(address(target)+(args['url-suffix']||''),{waitUntil:'load'});await page.addScriptTag({content:checks});for(const name of ['__regress','__regressReveal','__audit','__battleAudit']){try{const raw=await page.evaluate(async({name,n})=>await window[name](n),{name,n:Number(args.rounds||40)});const result=typeof raw==='string'?JSON.parse(raw):raw;const fail=(result.fails?.length||0)+(result.errs?.length||0)+(result.nIssues||0)+(result.out?.length||0);console.log(JSON.stringify({check:name,viewport:size,suffix:args['url-suffix']||'',pass:!fail,angle,result}));if(fail)process.exitCode=1;}catch(e){console.log(JSON.stringify({check:name,viewport:size,pass:false,error:e.message}));process.exitCode=1;}}
+ console.log(JSON.stringify({check:'console',viewport:size,pass:messages.length===0,messages}));if(messages.length)process.exitCode=1;}finally{await browser.close();}}

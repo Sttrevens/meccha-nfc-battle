@@ -1,0 +1,151 @@
+{
+ "pieces": {
+  "upperArmL": {
+   "tris": 260,
+   "joint": "shoulderL",
+   "part": "t3"
+  },
+  "upperArmR": {
+   "tris": 260,
+   "joint": "shoulderR",
+   "part": "t3"
+  },
+  "elbowCupL": {
+   "tris": 164,
+   "joint": "elbowL",
+   "part": "t3"
+  },
+  "elbowCupR": {
+   "tris": 164,
+   "joint": "elbowR",
+   "part": "t3"
+  },
+  "forearmR": {
+   "tris": 288,
+   "joint": "elbowR",
+   "part": "t3"
+  },
+  "forearmL": {
+   "tris": 140,
+   "joint": "elbowL",
+   "part": "t3"
+  },
+  "launcherCuffL": {
+   "tris": 88,
+   "joint": "elbowL",
+   "part": "t3"
+  },
+  "wristCuffL": {
+   "tris": 136,
+   "joint": "wristL",
+   "part": "t3"
+  },
+  "wristCuffR": {
+   "tris": 136,
+   "joint": "wristR",
+   "part": "t3"
+  },
+  "handL": {
+   "tris": 332,
+   "joint": "handL",
+   "part": "t3"
+  },
+  "handR": {
+   "tris": 328,
+   "joint": "handR",
+   "part": "t3"
+  },
+  "launcher": {
+   "tris": 1764,
+   "joint": "elbowL",
+   "part": "t3"
+  },
+  "helm": {
+   "tris": 3136,
+   "joint": "head",
+   "part": "h3"
+  },
+  "belt": {
+   "tris": 634,
+   "joint": "hips",
+   "part": "l3"
+  },
+  "tassets": {
+   "tris": 2880,
+   "joint": "hips",
+   "part": "l3"
+  },
+  "banner": {
+   "tris": 231,
+   "joint": "hips",
+   "part": "l3"
+  },
+  "thighL": {
+   "tris": 537,
+   "joint": "hipL",
+   "part": "l3"
+  },
+  "thighR": {
+   "tris": 585,
+   "joint": "hipR",
+   "part": "l3"
+  },
+  "shinL": {
+   "tris": 922,
+   "joint": "kneeL",
+   "part": "l3"
+  },
+  "shinR": {
+   "tris": 932,
+   "joint": "kneeR",
+   "part": "l3"
+  },
+  "bootL": {
+   "tris": 1432,
+   "joint": "ankleL",
+   "part": "l3"
+  },
+  "bootR": {
+   "tris": 1432,
+   "joint": "ankleR",
+   "part": "l3"
+  },
+  "chestBlock": {
+   "tris": 2698,
+   "joint": "chest",
+   "part": "t3"
+  },
+  "collar": {
+   "tris": 943,
+   "joint": "chest",
+   "part": "t3"
+  },
+  "pauldronR": {
+   "tris": 1092,
+   "joint": "shoulderR",
+   "part": "t3"
+  },
+  "pauldronL": {
+   "tris": 1092,
+   "joint": "shoulderL",
+   "part": "t3"
+  },
+  "cape": {
+   "tris": 806,
+   "joint": "backMount",
+   "part": "t3"
+  },
+  "vials": {
+   "tris": 1488,
+   "joint": "backMount",
+   "part": "t3"
+  },
+  "cleaver": {
+   "tris": 2646,
+   "joint": "handR",
+   "part": "w3"
+  }
+ },
+ "totalTris": 27546,
+ "jsonBytes": 682436
+}

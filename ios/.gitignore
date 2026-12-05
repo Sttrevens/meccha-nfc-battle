@@ -1,0 +1,6 @@
+build/
+*.xcuserstate
+xcuserdata/
+qa/*.png
+qa/*.json
+qa/*.log
